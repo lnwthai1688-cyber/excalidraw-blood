@@ -1,0 +1,5 @@
+Package {
+    name: "excalidraw_blood"
+    version: "0.1.0"
+    entry: "excalidraw_blood.main"
+}
